@@ -1,0 +1,17 @@
+#EXTM3U
+# Demo playlist for IPTV JVO Stream PRO
+# Open movie content by Blender Foundation
+# License: CC BY 3.0
+# https://creativecommons.org/licenses/by/3.0/
+
+#EXTINF:-1 group-title="DEMO CHANNELS",Big Buck Bunny - HLS Demo
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+#EXTINF:-1 group-title="DEMO CHANNELS",Sintel - HLS Demo
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+
+#EXTINF:-1 group-title="DEMO CHANNELS",Tears of Steel - HLS Demo
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+
+#EXTINF:-1 group-title="DEMO MOVIES",Big Buck Bunny (2008)
+https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
